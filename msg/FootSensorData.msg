@@ -1,0 +1,9 @@
+std_msgs/Header header
+uint32 sequence
+uint64 device_timestamp_us
+bool[8] valid
+float32[8] pressure_in_h2o
+float32[8] temperature_c
+bool trigger
+bool[2] i2c_controller_ready
+bool[2] mux_ready

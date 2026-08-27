@@ -1,0 +1,5 @@
+# Left foot ESP32-S3
+SUBSYSTEM=="tty", ATTRS{idVendor}=="303a", ATTRS{idProduct}=="1001", ATTRS{serial}=="D0:CF:13:1D:80:48", SYMLINK+="foot_sensor_left", GROUP="dialout", MODE="0660"
+
+# Right foot ESP32-S3
+SUBSYSTEM=="tty", ATTRS{idVendor}=="303a", ATTRS{idProduct}=="1001", ATTRS{serial}=="80:B5:4E:E3:21:BC", SYMLINK+="foot_sensor_right", GROUP="dialout", MODE="0660"
